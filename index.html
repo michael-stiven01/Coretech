@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coretech: ensamble de computadores a la medida, mantenimiento y venta de componentes en Cali. Por Michael Vergara, técnico en ensamblaje de equipos.">
+  <title>Coretech | Michael Vergara · Técnico en Ensamblaje de Equipos</title>
+
+  <!-- Tipografía IBM Plex: Sans para el texto, Mono para detalles técnicos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Permite a quien usa teclado saltarse el menú -->
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===================== HEADER + NAVBAR ===================== -->
+  <header class="header">
+    <div class="contenedor header__fila">
+      <a class="logo" href="index.html">core<span class="logo__punto">.</span>tech</a>
+
+      <nav aria-label="Navegación principal">
+        <button class="nav__boton" id="nav-boton" type="button" aria-expanded="false" aria-controls="nav-lista">Menú</button>
+        <ul class="nav__lista" id="nav-lista">
+          <li><a class="nav__enlace nav__enlace--activo" href="#inicio" aria-current="page">Inicio</a></li>
+          <li><a class="nav__enlace" href="#biografia">Sobre mí</a></li>
+          <li><a class="nav__enlace" href="pages/catalogo.html">Catálogo</a></li>
+          <li><a class="nav__enlace" href="pages/propuesta-valor.html">Propuesta de valor</a></li>
+          <li><a class="nav__enlace" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ===================== BANNER DE PRESENTACIÓN ===================== -->
+    <section class="banner" id="inicio" aria-labelledby="titulo-principal">
+      <div class="contenedor banner__grid">
+        <div>
+          <p class="banner__rol">Michael Vergara — Técnico en Ensamblaje de Equipos</p>
+          <h1 class="banner__titulo" id="titulo-principal">Computadores armados pieza por pieza, a la medida de tu trabajo o tu juego.</h1>
+          <p class="banner__descripcion">
+            En Coretech elijo, ensamblo y pruebo cada equipo antes de entregarlo. Trabajo con componentes
+            de Corsair, Samsung, Logitech G, NVIDIA, MSI y ASUS, y te explico qué compras y por qué.
+          </p>
+
+          <!-- Los 2 botones de llamado a la acción (CTA) -->
+          <div class="banner__acciones">
+            <a class="boton boton--primario" href="pages/catalogo.html">Ver catálogo</a>
+            <a class="boton boton--secundario boton--claro" href="#contacto">Cotizar mi equipo</a>
+          </div>
+
+          <ul class="banner__cifras" aria-label="Coretech en cifras">
+            <li class="banner__cifra"><strong>120+</strong><span>equipos ensamblados</span></li>
+            <li class="banner__cifra"><strong>2023</strong><span>año de fundación</span></li>
+            <li class="banner__cifra"><strong>24 h</strong><span>de pruebas por equipo</span></li>
+          </ul>
+        </div>
+
+        <img
+          class="banner__imagen"
+          src="img/perfil.webp"
+          alt="Manos de un técnico instalando una tarjeta gráfica en un PC abierto sobre la mesa de trabajo"
+          width="640" height="800">
+      </div>
+    </section>
+
+    <!-- ===================== BIOGRAFÍA + REDES ===================== -->
+    <section class="seccion" id="biografia" aria-labelledby="titulo-bio">
+      <div class="contenedor bio__grid">
+        <div>
+          <h2 class="seccion__titulo" id="titulo-bio">Sobre mí</h2>
+          <p class="seccion__intro">
+            Soy Michael Vergara, técnico en ensamblaje y mantenimiento de equipos de cómputo en Cali.
+            Empecé desarmando computadores por curiosidad y hoy armo equipos para estudiantes,
+            creadores de contenido, oficinas y jugadores. Mi regla es simple: nada sale del taller
+            sin pasar 24 horas de pruebas.
+          </p>
+
+          <!-- Redes sociales (mínimo 2). GitHub es real; las demás son de ejemplo -->
+          <div class="redes">
+            <h3 class="redes__titulo">Encuéntrame en</h3>
+            <ul class="redes__lista">
+              <li>
+                <a class="redes__enlace" href="https://github.com/michael-stiven01" target="_blank" rel="noopener noreferrer">
+                  GitHub<span class="redes__usuario">michael-stiven01</span>
+                </a>
+              </li>
+              <li>
+                <!-- Enlace de ejemplo: reemplazar por el perfil real -->
+                <a class="redes__enlace" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                  LinkedIn<span class="redes__usuario">michael-vergara</span>
+                </a>
+              </li>
+              <li>
+                <!-- Enlace de ejemplo: reemplazar por el perfil real -->
+                <a class="redes__enlace" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                  Instagram<span class="redes__usuario">@coretech.cali</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Línea de tiempo: una lista ordenada (ol) porque los hitos tienen orden -->
+        <ol class="linea-tiempo" aria-label="Trayectoria">
+          <li class="hito">
+            <p class="hito__anio">2019</p>
+            <h3 class="hito__titulo">Mi primer ensamble</h3>
+            <p class="hito__texto">
+              Con ahorros y piezas de segunda mano armé mi primer PC. Ahí aprendí, a la fuerza,
+              por qué la fuente de poder no es el lugar para ahorrar.
+            </p>
+          </li>
+          <li class="hito">
+            <p class="hito__anio">2021</p>
+            <h3 class="hito__titulo">Formación técnica en mantenimiento</h3>
+            <p class="hito__texto">
+              Terminé un curso técnico en mantenimiento y ensamble de computadores y empecé a reparar
+              los equipos de familiares y vecinos.
+            </p>
+          </li>
+          <li class="hito">
+            <p class="hito__anio">2023</p>
+            <h3 class="hito__titulo">Nace Coretech</h3>
+            <p class="hito__texto">
+              Convertí el pasatiempo en servicio: ensamble a la medida, mantenimiento preventivo y venta
+              de componentes, con entrega a domicilio en Cali.
+            </p>
+          </li>
+          <li class="hito">
+            <p class="hito__anio">2026</p>
+            <h3 class="hito__titulo">Coretech llega a la web</h3>
+            <p class="hito__texto">
+              Como estudiante de la Institución Universitaria Antonio José Camacho, construyo este sitio
+              para que mis clientes vean el catálogo y coticen sin esperar a que yo conteste el teléfono.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== FORMULARIO DE CONTACTO ===================== -->
+    <section class="seccion seccion--blanca" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contenedor">
+        <h2 class="seccion__titulo" id="titulo-contacto">Cuéntame tu proyecto</h2>
+        <p class="seccion__intro">
+          ¿Quieres armar un equipo, mejorar el que tienes o cotizar para tu oficina? Escríbeme
+          y te respondo con una propuesta en menos de 24 horas hábiles.
+        </p>
+
+        <div class="contacto__grid">
+          <!-- novalidate: desactiva los globos del navegador; la validación la hace main.js -->
+          <form class="formulario" id="form-contacto" novalidate>
+            <div class="campo">
+              <label class="campo__etiqueta" for="nombre">Nombre</label>
+              <input class="campo__control" type="text" id="nombre" name="nombre"
+                maxlength="20" autocomplete="given-name" required aria-describedby="error-nombre">
+              <p class="campo__error" id="error-nombre" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label class="campo__etiqueta" for="apellidos">Apellidos</label>
+              <input class="campo__control" type="text" id="apellidos" name="apellidos"
+                maxlength="20" autocomplete="family-name" required aria-describedby="error-apellidos">
+              <p class="campo__error" id="error-apellidos" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label class="campo__etiqueta" for="correo">Correo</label>
+              <input class="campo__control" type="email" id="correo" name="correo"
+                autocomplete="email" required aria-describedby="error-correo">
+              <p class="campo__error" id="error-correo" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label class="campo__etiqueta" for="telefono">Teléfono</label>
+              <!-- inputmode="numeric" abre el teclado numérico en el celular.
+                   Sin maxlength a propósito: si alguien pega "300-123-4567", el navegador
+                   cortaría ANTES de que main.js quite los guiones y quedarían 8 dígitos.
+                   main.js limpia primero y luego corta a 10. -->
+              <input class="campo__control" type="tel" id="telefono" name="telefono"
+                inputmode="numeric" autocomplete="tel-national" required
+                aria-describedby="ayuda-telefono error-telefono">
+              <p class="campo__ayuda" id="ayuda-telefono">10 dígitos, sin espacios.</p>
+              <p class="campo__error" id="error-telefono" aria-live="polite"></p>
+            </div>
+
+            <div class="campo campo--completo">
+              <label class="campo__etiqueta" for="descripcion">Describe tu proyecto</label>
+              <textarea class="campo__control" id="descripcion" name="descripcion" rows="5"
+                maxlength="500" required aria-describedby="ayuda-descripcion error-descripcion"></textarea>
+              <p class="campo__ayuda" id="ayuda-descripcion">Para qué lo usarás, presupuesto aproximado y si ya tienes alguna pieza.</p>
+              <p class="campo__error" id="error-descripcion" aria-live="polite"></p>
+            </div>
+
+            <div class="formulario__pie">
+              <button class="boton boton--primario" type="submit">Enviar email</button>
+              <span class="campo__ayuda">Todos los campos son obligatorios.</span>
+            </div>
+
+            <!-- Mensaje de agradecimiento: main.js lo rellena y lo muestra -->
+            <p class="mensaje-exito" id="mensaje-exito" role="status" hidden></p>
+          </form>
+
+          <ul class="contacto__datos">
+            <li class="contacto__dato">
+              <span>Correo</span>
+              <a href="mailto:contacto@coretech.example">contacto@coretech.example</a>
+            </li>
+            <li class="contacto__dato">
+              <span>Teléfono / WhatsApp</span>
+              300 000 0000
+            </li>
+            <li class="contacto__dato">
+              <span>Horario</span>
+              Lunes a sábado, 9:00 a. m. – 6:00 p. m.
+            </li>
+            <li class="contacto__dato">
+              <span>Zona de servicio</span>
+              Cali, Valle del Cauca. Recogida y entrega a domicilio.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section class="seccion" id="testimonios" aria-labelledby="titulo-testimonios">
+      <div class="contenedor">
+        <h2 class="seccion__titulo" id="titulo-testimonios">Lo que dicen mis clientes</h2>
+        <p class="seccion__intro">Algunas personas y empresas que ya trabajan con un equipo armado en Coretech.</p>
+        <!-- main.js pinta aquí las tarjetas a partir del arreglo "testimonios" -->
+        <div class="testimonios__grid" id="testimonios-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__titulo">core.tech</p>
+          <p>
+            Ensamble de computadores a la medida, mantenimiento y venta de componentes y accesorios
+            en Cali. Cada equipo sale con 24 horas de pruebas y 12 meses de garantía de ensamble.
+          </p>
+        </div>
+        <div>
+          <p class="footer__titulo">Navegación</p>
+          <ul class="footer__lista">
+            <li><a href="#biografia">Sobre mí</a></li>
+            <li><a href="pages/catalogo.html">Catálogo</a></li>
+            <li><a href="pages/propuesta-valor.html">Propuesta de valor</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__titulo">Contacto</p>
+          <ul class="footer__lista">
+            <li><a href="mailto:contacto@coretech.example">contacto@coretech.example</a></li>
+            <li>300 000 0000</li>
+            <li>Cali, Colombia</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__legal">
+        © <span data-anio>2026</span> Coretech · Michael Vergara. Proyecto académico de Desarrollo de
+        Aplicaciones Web, UNIAJC. Precios de referencia.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Orden importante: storage.js define funciones que main.js usa -->
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
