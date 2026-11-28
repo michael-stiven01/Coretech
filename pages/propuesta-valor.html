@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Por qué armar tu equipo con Coretech: ensamble a la medida, 24 horas de pruebas, garantía de 12 meses y planes de mantenimiento.">
+  <title>Propuesta de valor | Coretech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="contenedor header__fila">
+      <a class="logo" href="../index.html">core<span class="logo__punto">.</span>tech</a>
+
+      <nav aria-label="Navegación principal">
+        <button class="nav__boton" id="nav-boton" type="button" aria-expanded="false" aria-controls="nav-lista">Menú</button>
+        <ul class="nav__lista" id="nav-lista">
+          <li><a class="nav__enlace" href="../index.html">Inicio</a></li>
+          <li><a class="nav__enlace" href="../index.html#biografia">Sobre mí</a></li>
+          <li><a class="nav__enlace" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav__enlace nav__enlace--activo" href="propuesta-valor.html" aria-current="page">Propuesta de valor</a></li>
+          <li><a class="nav__enlace" href="../index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="encabezado-pagina">
+      <div class="contenedor">
+        <h1 class="seccion__titulo">Un equipo que funciona el día uno y el día mil</h1>
+        <p>
+          Comprar piezas es fácil; que trabajen bien juntas durante años es otra cosa. Esto es lo que
+          recibes cuando tu equipo pasa por el taller de Coretech.
+        </p>
+      </div>
+    </div>
+
+    <!-- ===================== SECCIÓN PRINCIPAL ===================== -->
+    <section class="seccion" aria-labelledby="titulo-ensamble">
+      <div class="contenedor">
+        <h2 class="seccion__titulo" id="titulo-ensamble">Ensamble a la medida, en cuatro pasos</h2>
+        <p class="seccion__intro">
+          No vendo «el PC más potente que alcance el presupuesto», sino el que tiene sentido para lo
+          que vas a hacer. Así se ve el proceso de principio a fin.
+        </p>
+
+        <img class="propuesta__imagen" src="../img/taller.webp" width="1280" height="716"
+          alt="Mesa de trabajo del taller con un PC abierto, multímetro y bandejas de piezas organizadas">
+
+        <!-- ol + contador CSS: el número de cada paso lo pone styles.css -->
+        <ol class="pasos">
+          <li class="paso">
+            <h3>Diagnóstico de uso</h3>
+            <p>Hablamos de qué programas o juegos usas, cuánto quieres invertir y qué piezas ya tienes y pueden reutilizarse.</p>
+          </li>
+          <li class="paso">
+            <h3>Selección compatible</h3>
+            <p>Reviso compatibilidad de socket, fuente, tamaño de la caja y temperaturas. Recibes la lista con el porqué de cada pieza.</p>
+          </li>
+          <li class="paso">
+            <h3>Ensamble y cableado</h3>
+            <p>Montaje con pulsera antiestática, gestión de cables para buen flujo de aire, BIOS actualizada y perfiles de memoria activos.</p>
+          </li>
+          <li class="paso">
+            <h3>24 horas de pruebas</h3>
+            <p>Pruebas de estrés de CPU, GPU y memoria. Entrego el informe de temperaturas junto con el equipo y los drivers instalados.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SECCIÓN SECUNDARIA ===================== -->
+    <section class="seccion seccion--blanca" aria-labelledby="titulo-garantia">
+      <div class="contenedor">
+        <h2 class="seccion__titulo" id="titulo-garantia">Garantía y soporte después de la compra</h2>
+        <p class="seccion__intro">La relación no termina al entregar el equipo. Esto queda incluido en cada ensamble:</p>
+
+        <div class="garantias">
+          <div class="garantia">
+            <h3>12 meses de garantía de ensamble</h3>
+            <p>Si algo falla por el montaje, lo reviso y lo corrijo sin costo, en el taller o a domicilio dentro de Cali.</p>
+          </div>
+          <div class="garantia">
+            <h3>Gestión de garantías de fábrica</h3>
+            <p>Si una pieza sale defectuosa, me encargo del trámite con la marca. Tú no tienes que hacer filas ni llamadas.</p>
+          </div>
+          <div class="garantia">
+            <h3>Primer mantenimiento sin costo</h3>
+            <p>A los seis meses hago limpieza interna, revisión de temperaturas y actualización de drivers.</p>
+          </div>
+          <div class="garantia">
+            <h3>Soporte remoto</h3>
+            <p>Dudas de configuración, drivers o rendimiento las resolvemos por videollamada o acceso remoto.</p>
+          </div>
+        </div>
+
+        <!-- Tabla semántica: caption, thead con th scope="col", tbody -->
+        <div class="tabla-contenedor">
+          <table class="tabla">
+            <caption>Planes de mantenimiento para equipos de cualquier origen</caption>
+            <thead>
+              <tr>
+                <th scope="col">Plan</th>
+                <th scope="col">Incluye</th>
+                <th scope="col">Frecuencia sugerida</th>
+                <th scope="col">Precio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Básico</th>
+                <td>Limpieza interna y externa, revisión de ventiladores</td>
+                <td>Cada 12 meses</td>
+                <td class="numero">$ 90.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Completo</th>
+                <td>Básico + cambio de pasta térmica y optimización del sistema</td>
+                <td>Cada 6 a 12 meses</td>
+                <td class="numero">$ 150.000</td>
+              </tr>
+              <tr>
+                <th scope="row">Gamer / Pro</th>
+                <td>Completo + pads térmicos de GPU, gestión de cables y prueba de estrés</td>
+                <td>Cada 6 meses</td>
+                <td class="numero">$ 230.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cierre-cta">
+          <div>
+            <h3 class="seccion__titulo">¿Armamos el tuyo?</h3>
+            <p>Cuéntame para qué lo necesitas y te envío una propuesta con tres opciones de presupuesto.</p>
+          </div>
+          <a class="boton boton--primario" href="../index.html#contacto">Cotizar mi equipo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__titulo">core.tech</p>
+          <p>
+            Ensamble de computadores a la medida, mantenimiento y venta de componentes y accesorios
+            en Cali. Cada equipo sale con 24 horas de pruebas y 12 meses de garantía de ensamble.
+          </p>
+        </div>
+        <div>
+          <p class="footer__titulo">Navegación</p>
+          <ul class="footer__lista">
+            <li><a href="../index.html#biografia">Sobre mí</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="propuesta-valor.html">Propuesta de valor</a></li>
+            <li><a href="../index.html#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__titulo">Contacto</p>
+          <ul class="footer__lista">
+            <li><a href="mailto:contacto@coretech.example">contacto@coretech.example</a></li>
+            <li>300 000 0000</li>
+            <li>Cali, Colombia</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__legal">
+        © <span data-anio>2026</span> Coretech · Michael Vergara. Proyecto académico de Desarrollo de
+        Aplicaciones Web, UNIAJC. Precios de referencia.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
