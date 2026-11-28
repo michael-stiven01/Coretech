@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de Coretech: laptops, componentes, monitores y periféricos de ASUS, MSI, Samsung, NVIDIA, Corsair y Logitech G.">
+  <title>Catálogo | Coretech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Las rutas suben un nivel (../) porque esta página está dentro de /pages -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/sidebar.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- data-fondo-inerte: catalogo.js desactiva estas zonas mientras el sidebar está abierto -->
+  <header class="header" data-fondo-inerte>
+    <div class="contenedor header__fila">
+      <a class="logo" href="../index.html">core<span class="logo__punto">.</span>tech</a>
+
+      <nav aria-label="Navegación principal">
+        <button class="nav__boton" id="nav-boton" type="button" aria-expanded="false" aria-controls="nav-lista">Menú</button>
+        <ul class="nav__lista" id="nav-lista">
+          <li><a class="nav__enlace" href="../index.html">Inicio</a></li>
+          <li><a class="nav__enlace" href="../index.html#biografia">Sobre mí</a></li>
+          <li><a class="nav__enlace nav__enlace--activo" href="catalogo.html" aria-current="page">Catálogo</a></li>
+          <li><a class="nav__enlace" href="propuesta-valor.html">Propuesta de valor</a></li>
+          <li><a class="nav__enlace" href="../index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" data-fondo-inerte>
+    <div class="encabezado-pagina">
+      <div class="contenedor">
+        <h1 class="seccion__titulo">Catálogo de equipos y accesorios</h1>
+        <p>Laptops, componentes, monitores y periféricos que uso y recomiendo en mis ensambles. Precios en pesos colombianos.</p>
+      </div>
+    </div>
+
+    <section class="seccion" id="catalogo" aria-labelledby="titulo-listado">
+      <div class="contenedor">
+        <h2 class="solo-lector" id="titulo-listado">Productos</h2>
+
+        <!-- ===================== FILTROS ===================== -->
+        <!-- Es un <form> para que "Filtrar" funcione también con la tecla Enter -->
+        <form class="filtros" id="form-filtros" aria-label="Filtrar productos">
+          <div class="campo">
+            <label class="campo__etiqueta" for="filtro-categoria">Categoría</label>
+            <select class="campo__control" id="filtro-categoria" name="categoria">
+              <option value="">Todas las categorías</option>
+              <!-- catalogo.js agrega aquí las categorías que existan en data.js -->
+            </select>
+          </div>
+
+          <div class="campo">
+            <label class="campo__etiqueta" for="filtro-marca">Marca</label>
+            <select class="campo__control" id="filtro-marca" name="marca">
+              <option value="">Todas las marcas</option>
+            </select>
+          </div>
+
+          <div class="filtros__acciones">
+            <button class="boton boton--primario" type="submit">Filtrar</button>
+            <button class="boton boton--secundario" type="button" id="boton-limpiar">Limpiar filtros</button>
+          </div>
+        </form>
+
+        <!-- aria-live: el lector de pantalla anuncia "Mostrando 1–10 de 20" al cambiar -->
+        <p class="catalogo__estado" id="catalogo-estado" aria-live="polite"></p>
+
+        <!-- ===================== LISTADO (lo llena catalogo.js) ===================== -->
+        <ul class="catalogo__grid" id="catalogo-grid" aria-busy="true"></ul>
+
+        <!-- ===================== PAGINACIÓN ===================== -->
+        <nav class="paginacion" id="paginacion" aria-label="Paginación del catálogo"></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-fondo-inerte>
+    <div class="contenedor">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__titulo">core.tech</p>
+          <p>
+            Ensamble de computadores a la medida, mantenimiento y venta de componentes y accesorios
+            en Cali. Cada equipo sale con 24 horas de pruebas y 12 meses de garantía de ensamble.
+          </p>
+        </div>
+        <div>
+          <p class="footer__titulo">Navegación</p>
+          <ul class="footer__lista">
+            <li><a href="../index.html#biografia">Sobre mí</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="propuesta-valor.html">Propuesta de valor</a></li>
+            <li><a href="../index.html#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__titulo">Contacto</p>
+          <ul class="footer__lista">
+            <li><a href="mailto:contacto@coretech.example">contacto@coretech.example</a></li>
+            <li>300 000 0000</li>
+            <li>Cali, Colombia</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__legal">
+        © <span data-anio>2026</span> Coretech · Michael Vergara. Proyecto académico de Desarrollo de
+        Aplicaciones Web, UNIAJC. Precios de referencia.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===================== SIDEBAR "VER DETALLE" ===================== -->
+  <!-- Fuera de <main> para que no quede inerte cuando se abre -->
+  <div class="sidebar-fondo" id="sidebar-fondo" hidden></div>
+  <aside class="sidebar" id="sidebar-detalle" role="dialog" aria-modal="true"
+    aria-labelledby="detalle-titulo" aria-hidden="true">
+    <div class="sidebar__cabecera">
+      <h2 class="sidebar__titulo" id="detalle-titulo">Detalle del producto</h2>
+      <button class="sidebar__cerrar" id="detalle-cerrar" type="button">Cerrar</button>
+    </div>
+    <div class="sidebar__contenido" id="detalle-contenido"></div>
+  </aside>
+
+  <!-- Orden: datos -> utilidades -> lógica que las usa -->
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/catalogo.js"></script>
+</body>
+</html>
